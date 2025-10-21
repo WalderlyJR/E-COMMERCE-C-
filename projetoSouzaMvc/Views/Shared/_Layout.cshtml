@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ProjetoSouzaMvc</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/css/header.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/footer.css">
+    <link rel="stylesheet" href="~/ProjetoSouzaMvc.styles.css" asp-append-version="true" />
+    @RenderSection("Styles", required: false)
+</head>
+
+<body>
+    <header>
+        <ul class="informacao">
+            <li>
+                <a asp-area="" asp-controller="Home" asp-action="Index">Início</a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Home" asp-action="Sobre">Sobre</a>
+            </li>
+            <li class="categoria">
+                <span>Categoria <i class="fa-solid fa-chevron-down"></i></span>
+                <ul class="subcategorias">
+                    <li>
+                        <a asp-area="" asp-controller="Iphone" asp-action="Iphones">iPhones</a>
+                    </li>
+                    <li>
+                        <a asp-area="" asp-controller="Produtos" asp-action="JBL">JBL</a>
+                    </li>
+                    <li>
+                        <a asp-area="" asp-controller="Produtos" asp-action="SmartWatchs">Smart Watches</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Conta" asp-action="Login">Login</a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Conta" asp-action="Register">Cadastro</a>
+            </li>
+            <li>
+                <a asp-area="" asp-controller="Home" asp-action="Ajuda">Ajuda</a>
+            </li>
+            <li class="carrinho1"><a asp-area="" asp-controller="Home" asp-action="Carrinho"></a> <img src="~/img/icons8-carrinho-30.png" alt=""></li>
+        </ul>
+        <div class="menu-hamburguer" id="hamburguer">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        @RenderBody() <!-- Onde o conteúdo das páginas será renderizado -->
+    </main>
+
+
+
+
+
+    @await RenderSectionAsync("Scripts", required: false) <!-- Permite adicionar scripts específicos -->
+
+    <script>
+        document.getElementById("hamburguer").addEventListener("click", function () {
+            const menu = document.querySelector(".informacao");
+            menu.classList.toggle("active");
+        });
+    </script>
+</body>
+
+</html>

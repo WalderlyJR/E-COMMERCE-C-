@@ -1,0 +1,232 @@
+@{
+    ViewData["Title"] = "JBL";
+}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Celulares</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/index.css">
+    <link rel="stylesheet" href="~/css/produtos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="~/js/site.js"></script>
+
+</head>
+
+<body>
+
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="~/img/banner1-jbl.png" class="d-block w-100" alt="Jbl 1">
+            </div>
+            <div class="carousel-item">
+                <img src="~/img/banner2-jbl.jpg" class="d-block w-100" alt="Jbl 2">
+            </div>
+            <div class="carousel-item">
+                <img src="~/img/banner3-jbl.jpg" class="d-block w-100" alt="Jbl 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container mt-4">
+        <h2 class="titulo-celulares">JBLs Disponíveis</h2>
+
+        <input type="text" id="searchBar" class="form-control mb-3" onkeyup="filterProducts()"
+            placeholder="Procurar por JBLs">
+
+        <div class="row" id="products">
+
+
+            <div class="col-12 col-md-4 mb-4"
+                data-name="JBL, Caixa de Som, Charge 5, Bluetooth, À Prova D'água e Poeira - Preta">
+                <div class="card h-100 shadow-sm">
+                    <img class="card-img-top color-image" src="~/img/compras1-jbl-preto.jpg" alt="JBL Charge 5 Preto"
+                        data-product="1" data-color="Preto">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">JBL, Caixa de Som, Charge 5, Bluetooth, À Prova D'água e Poeira - Preto
+                        </h5>
+                        <span class="price">R$ 899,99</span>
+                        <p class="card-text mt-2"><strong>Especificações:</strong></p>
+                        <ul class="especificacoes">
+                            <li><strong>Marca:</strong> JBL</li>
+                            <li><strong>Potência Máxima:</strong> 40 Watts</li>
+                            <li><strong>Resposta de Frequência:</strong> 20 KHz</li>
+                            <li><strong>Conectividade:</strong> Bluetooth 5.1</li>
+                            <li><strong>Modo de Saída de Áudio:</strong> Stereo</li>
+                            <li><strong>Autonomia:</strong> Até 20 horas</li>
+                            <li><strong>Classificação IP:</strong> IP67 (à prova d'água e poeira)</li>
+                            <li><strong>Carregamento:</strong> Powerbank integrado</li>
+                            <li><strong>Tecnologia Extra:</strong> PartyBoost para conexão de múltiplas caixas</li>
+                        </ul>
+                        <p class="card-text mt-2">
+                            <strong>Destaques:</strong> O som JBL Original Pro oferece uma experiência imersiva e
+                            potente.
+                            Perfeito para festas, viagens ou momentos relaxantes.
+                        </p>
+                        <label for="color"><strong>Cor:</strong> <span class="selecionar-cor"
+                                data-product="1">Preto</span></label>
+                        <div>
+                            <button class="cores-circulo" style="background-color:black;" data-color="Preto"
+                                data-product="1"></button>
+                        </div>
+
+                        <a href="#" class="btn btn-warning btn-block mt-3">Comprar</a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 mb-4"
+                data-name="JBL, Caixa de Som, Charge 5, Bluetooth, À Prova D'água e Poeira - Azul">
+                <div class="card h-100 shadow-sm">
+                    <img class="card-img-top color-image" src="~/img/compras2-jbl-azul.jpg" alt="JBL Charge 5 Azul"
+                        data-product="2" data-color="Azul">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">JBL, Caixa de Som, Charge 5, Bluetooth, À Prova D'água e Poeira -
+                            Azul</h5>
+                        <span class="price">R$ 849,00</span>
+                        <p class="card-text mt-2"><strong>Especificações:</strong></p>
+                        <ul class="especificacoes">
+                            <li><strong>Marca:</strong> JBL</li>
+                            <li><strong>Potência Máxima:</strong> 40 Watts</li>
+                            <li><strong>Conectividade:</strong> Bluetooth</li>
+                            <li><strong>Modo de Saída de Áudio:</strong> Stereo</li>
+                            <li><strong>Autonomia:</strong> Até 20 horas</li>
+                            <li><strong>Classificação IP:</strong> IP67 (à prova d'água e poeira)</li>
+                            <li><strong>Carregamento:</strong> Powerbank integrado</li>
+                            <li><strong>Tipo de Montagem:</strong> Suporte de mesa</li>
+                        </ul>
+                        <p class="card-text mt-2">
+                            <strong>Destaques:</strong> Leve o incrível poder do JBL Pro Sound com você, som nítido
+                            e claro, bateria de longa duração e resistência extrema para qualquer aventura.
+                        </p>
+                        <label for="color"><strong>Cor:</strong> <span class="selecionar-cor"
+                                data-product="2">Azul</span></label>
+                        <div>
+                            <button class="cores-circulo" style="background-color:blue;" data-color="Azul"
+                                data-product="2"></button>
+                        </div>
+
+                        <a href="#" class="btn btn-warning btn-block mt-3">Comprar</a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 mb-4"
+                data-name="JBL, Caixa de Som Bluetooth Flip 6, Bluetooth, À Prova D'água e Poeira - Preto">
+                <div class="card h-100 shadow-sm">
+                    <img class="card-img-top color-image" src="~/img/compras3-jbl-preta.jpg" alt="JBL Flip 6 Preto"
+                        data-product="3" data-color="Preto">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">JBL, Caixa de Som Bluetooth Flip 6, Bluetooth, À Prova D'água e Poeira -
+                        </h5>
+                        <span class="price">R$ 597,34</span>
+                        <p class="card-text mt-2"><strong>Especificações:</strong></p>
+                        <ul class="especificacoes">
+                            <li><strong>Marca:</strong> JBL</li>
+                            <li><strong>Potência Máxima:</strong> 30 Watts</li>
+                            <li><strong>Resposta de Frequência:</strong> 60 Hz</li>
+                            <li><strong>Conectividade:</strong> Bluetooth</li>
+                            <li><strong>Modo de Saída de Áudio:</strong> Stereo</li>
+                            <li><strong>Autonomia:</strong> Até 12 horas</li>
+                            <li><strong>Classificação IP:</strong> IP67 (à prova d'água e poeira)</li>
+                            <li><strong>Recursos Adicionais:</strong> JBL PartyBoost / JBL Portable App</li>
+                        </ul>
+                        <p class="card-text mt-2">
+                            <strong>Destaques:</strong> Caixa de som portátil com som poderoso, ideal para festas e
+                            aventuras ao ar
+                            livre, resistente à água e poeira para máxima durabilidade.
+                        </p>
+                        <label for="color"><strong>Cor:</strong> <span class="selecionar-cor"
+                                data-product="3">Preto</span></label>
+                        <div>
+                            <button class="cores-circulo" style="background-color:black;" data-color="Preto"
+                                data-product="3"></button>
+                        </div>
+
+                        <a href="#" class="btn btn-warning btn-block mt-3">Comprar</a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 mb-4"
+                data-name="JBL, Caixa de Som Bluetooth Flip 6, Bluetooth, À Prova D'água e Poeira - Cinza">
+                <div class="card h-100 shadow-sm">
+                    <img class="card-img-top color-image" src="~/img/compras3-jbl-cinza.jpg" alt="BL Flip 6 Cinza"
+                        data-product="4" data-color="Cinza">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">JBL, Caixa de Som Bluetooth Flip 6, Bluetooth, À Prova D'água e Poeira -
+                        </h5>
+                        <span class="price">R$ 782,34</span>
+                        <p class="card-text mt-2"><strong>Especificações:</strong></p>
+                        <ul class="especificacoes">
+                            <li><strong>Marca:</strong> JBL</li>
+                            <li><strong>Potência Máxima:</strong> 30 Watts</li>
+                            <li><strong>Resposta de Frequência:</strong> 60 Hz</li>
+                            <li><strong>Conectividade:</strong> Bluetooth</li>
+                            <li><strong>Modo de Saída de Áudio:</strong> Stereo</li>
+                            <li><strong>Autonomia:</strong> Até 12 horas</li>
+                            <li><strong>Classificação IP:</strong> IP67 (à prova d'água e poeira)</li>
+                            <li><strong>Recursos Adicionais:</strong> JBL PartyBoost / JBL Portable App</li>
+                        </ul>
+                        <p class="card-text mt-2">
+                            <strong>Destaques:</strong> Caixa de som portátil com som poderoso, ideal para festas e
+                            aventuras ao ar
+                            livre, resistente à água e poeira para máxima durabilidade.
+                        </p>
+                        <label for="color"><strong>Cor:</strong><span class="selecionar-cor"
+                                data-product="4">Cinza</span></label>
+                        <div>
+                            <button class="cores-circulo" style="background-color:rgb(147, 148, 158)" data-color="Cinza"
+                                data-product="4"></button>
+                        </div>
+
+                        <a href="#" class="btn btn-warning btn-block mt-3">Comprar</a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-bottom-wrapper">
+            <p style="color: #fff;">&copy; 2024 Souza Iphones. Todos os direitos reservados.</p>
+        </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-links">
+                <a asp-controller="Home" asp-action="Sobre">Sobre nós</a> |
+                <a asp-controller="Home" asp-action="Contato">Contato</a> |
+                <a asp-controller="Home" asp-action="Privacy">Política de Privacidade</a> |
+                <a asp-controller="Home" asp-action="TermosDeUso">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

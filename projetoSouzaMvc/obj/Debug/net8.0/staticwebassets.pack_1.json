@@ -1,0 +1,517 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ProjetoSouzaMvc.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ProjetoSouzaMvc.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\adicionar.css",
+      "PackagePath": "staticwebassets\\css\\adicionar.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\ajuda.css",
+      "PackagePath": "staticwebassets\\css\\ajuda.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\cadastroCliente.css",
+      "PackagePath": "staticwebassets\\css\\cadastroCliente.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\header.css",
+      "PackagePath": "staticwebassets\\css\\header.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\index.css",
+      "PackagePath": "staticwebassets\\css\\index.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\produtos.css",
+      "PackagePath": "staticwebassets\\css\\produtos.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\css\\sobre.css",
+      "PackagePath": "staticwebassets\\css\\sobre.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\116PROMAXTITANIO51Ob4NuYWSL._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\116PROMAXTITANIO51Ob4NuYWSL._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\11Iphonecamera-removebg-preview.png",
+      "PackagePath": "staticwebassets\\img\\11Iphonecamera-removebg-preview.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\11VERMELHOD_NQ_NP_2X_909597-MLU77118781520_062024-F.webp",
+      "PackagePath": "staticwebassets\\img\\11VERMELHOD_NQ_NP_2X_909597-MLU77118781520_062024-F.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\13PRoazul.png",
+      "PackagePath": "staticwebassets\\img\\13PRoazul.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\13ProPreto.png",
+      "PackagePath": "staticwebassets\\img\\13ProPreto.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\13Proverde.png",
+      "PackagePath": "staticwebassets\\img\\13Proverde.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\13Provermelho.png",
+      "PackagePath": "staticwebassets\\img\\13Provermelho.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\15PRO.jpeg",
+      "PackagePath": "staticwebassets\\img\\15PRO.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\15PROBRANCO41+jLq6yJKL._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\15PROBRANCO41+jLq6yJKL._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\16PROMAXBRANCO415NCnUwFlL._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\16PROMAXBRANCO415NCnUwFlL._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\16PROMAXTITANIO-ROSA51op-XCMoDL._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\16PROMAXTITANIO-ROSA51op-XCMoDL._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\ACOMPANHAMENTO11D_NQ_NP_2X_684873-MLU77171929288_072024-F.webp",
+      "PackagePath": "staticwebassets\\img\\ACOMPANHAMENTO11D_NQ_NP_2X_684873-MLU77171929288_072024-F.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\ACOMPANHAMENTOTITANIO-ROSA51qnZXzVPEL._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\ACOMPANHAMENTOTITANIO-ROSA51qnZXzVPEL._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\ACOMPANHAMENTOTITANIO51LMvfoov-L._AC_SL1000_.jpg",
+      "PackagePath": "staticwebassets\\img\\ACOMPANHAMENTOTITANIO51LMvfoov-L._AC_SL1000_.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2173.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2173.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2174.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2174.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2175.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2175.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2176.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2176.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2177.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2177.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2178.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2178.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2179.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2179.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2180.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2180.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IMG_2181.jpeg",
+      "PackagePath": "staticwebassets\\img\\IMG_2181.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IPHONE11BRANCOD_NQ_NP_2X_831456-MLB80958999655_112024-F.webp",
+      "PackagePath": "staticwebassets\\img\\IPHONE11BRANCOD_NQ_NP_2X_831456-MLB80958999655_112024-F.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\IPHONE11PRETOD_NQ_NP_2X_893198-MLU77385291701_072024-F.webp",
+      "PackagePath": "staticwebassets\\img\\IPHONE11PRETOD_NQ_NP_2X_893198-MLU77385291701_072024-F.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\TODOSOSMODELOS11D_NQ_NP_2X_940945-MLU77385311609_072024-F.webp",
+      "PackagePath": "staticwebassets\\img\\TODOSOSMODELOS11D_NQ_NP_2X_940945-MLU77385311609_072024-F.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\WhatsApp Image 2024-11-25 at 14.11.44(1).jpeg",
+      "PackagePath": "staticwebassets\\img\\WhatsApp Image 2024-11-25 at 14.11.44(1).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner1-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner1-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner1-jbl.png",
+      "PackagePath": "staticwebassets\\img\\banner1-jbl.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner2-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner2-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner2-iphone.webp",
+      "PackagePath": "staticwebassets\\img\\banner2-iphone.webp"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner2-jbl.jpg",
+      "PackagePath": "staticwebassets\\img\\banner2-jbl.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner3-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner3-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner3-jbl.jpg",
+      "PackagePath": "staticwebassets\\img\\banner3-jbl.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner4-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner4-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner5-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner5-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner6-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner6-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\banner7-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\banner7-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras1-iphone-black.jpg",
+      "PackagePath": "staticwebassets\\img\\compras1-iphone-black.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras1-iphone-pink.jpg",
+      "PackagePath": "staticwebassets\\img\\compras1-iphone-pink.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras1-iphone-ultramarine.jpg",
+      "PackagePath": "staticwebassets\\img\\compras1-iphone-ultramarine.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras1-iphone-white.jpg",
+      "PackagePath": "staticwebassets\\img\\compras1-iphone-white.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras1-jbl-preto.jpg",
+      "PackagePath": "staticwebassets\\img\\compras1-jbl-preto.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras2-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\compras2-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras2-jbl-azul.jpg",
+      "PackagePath": "staticwebassets\\img\\compras2-jbl-azul.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras3-iphone.jpg",
+      "PackagePath": "staticwebassets\\img\\compras3-iphone.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras3-jbl-cinza.jpg",
+      "PackagePath": "staticwebassets\\img\\compras3-jbl-cinza.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras3-jbl-preta.jpg",
+      "PackagePath": "staticwebassets\\img\\compras3-jbl-preta.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\compras4-iphone-green.jpg",
+      "PackagePath": "staticwebassets\\img\\compras4-iphone-green.jpg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\icons8-instagram-100.png",
+      "PackagePath": "staticwebassets\\img\\icons8-instagram-100.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\icons8-whatsapp-100.png",
+      "PackagePath": "staticwebassets\\img\\icons8-whatsapp-100.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\imagemSEMFUNDO.png",
+      "PackagePath": "staticwebassets\\img\\imagemSEMFUNDO.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\instagram.png",
+      "PackagePath": "staticwebassets\\img\\instagram.png"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\img\\whats.jpeg",
+      "PackagePath": "staticwebassets\\img\\whats.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\js\\cadastroCliente.js",
+      "PackagePath": "staticwebassets\\js\\cadastroCliente.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\aluno.senai\\Desktop\\projetoSouzaMvc\\wwwroot\\video\\videoplayback.mp4",
+      "PackagePath": "staticwebassets\\video\\videoplayback.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ProjetoSouzaMvc.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ProjetoSouzaMvc.props",
+      "PackagePath": "build\\ProjetoSouzaMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ProjetoSouzaMvc.props",
+      "PackagePath": "buildMultiTargeting\\ProjetoSouzaMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ProjetoSouzaMvc.props",
+      "PackagePath": "buildTransitive\\ProjetoSouzaMvc.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,176 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/WhatsApp Image 2024-11-25 at 14.11.44(1).jpeg" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/css/sobre.css">
+    <link rel="stylesheet" href="~/css/footer.css" />
+    <link rel="stylesheet" href="~/css/header.css" asp-append-version="true" />
+
+    <title>SouzaIphone</title>
+</head>
+
+<body>
+
+
+    <!-- Logo sobre o vídeo -->
+    <div class="logo">
+        <img src="~/img/imagemSEMFUNDO.png" alt="Logo SouzaIphone">
+    </div>
+
+    <!-- Título -->
+    <div>
+        <h1 class="titulo">Sobre Nossa Loja</h1>
+    </div>
+
+    <!-- Carrossel -->
+    <div class="carousel-container">
+        <div class="carousel-slide">
+            <img src="~/img/IMG_2173.jpeg" alt="Slide 1">
+            <img src="~/img/IMG_2174.jpeg" alt="Slide 2">
+            <img src="~/img/IMG_2175.jpeg" alt="Slide 3">
+            <img src="~/img/IMG_2176.jpeg" alt="Slide 4">
+            <img src="~/img/IMG_2177.jpeg" alt="Slide 5">
+        </div>
+        <button class="prev-btn">&#10094;</button>
+        <button class="next-btn">&#10095;</button>
+    </div>
+
+    <!-- Seção sobre a loja -->
+    <section class="sobre">
+        <h2>Quem Somos?</h2>
+        <p>Somos uma loja focada em produtos de alta qualidade e atendimento diferenciado. Oferecemos iPhones, Smart
+            Watches, caixas de som JBL e acessórios para garantir a melhor experiência ao cliente.</p>
+    </section>
+
+    <!-- Seção de localização -->
+    <section class="localizacao">
+        <h2>Localização</h2>
+        <p>Estamos localizados em Camaçari, Bahia, e nossa loja está de portas abertas para atendê-lo com o melhor
+            serviço e produtos de qualidade!</p>
+    </section>
+
+    <!-- Seção de dúvidas frequentes -->
+    <!-- Seção de dúvidas frequentes -->
+    <section class="duvidas">
+        <h2>Dúvidas Frequentes</h2>
+        <ul>
+            <li>
+                <a href="https://wa.me/123456789?text=Tenho%20uma%20dúvida%20sobre%20o%20envio%20do%20meu%20pedido."
+                    target="_blank">
+                    Meu pedido já foi enviado?
+                </a>
+            </li>
+            <li>
+                <a href="https://wa.me/123456789?text=Meu%20pedido%20foi%20cancelado,%20o%20que%20fazer?"
+                    target="_blank">
+                    Meu pedido foi cancelado, o que fazer?
+                </a>
+            </li>
+            <li>
+                <a href="https://wa.me/123456789?text=Recebi%20meu%20pedido%20errado,%20como%20proceder?"
+                    target="_blank">
+                    Recebi meu pedido errado, como proceder?
+                </a>
+            </li>
+            <li>
+                <a href="https://wa.me/123456789?text=Gostaria%20de%20comprar%20pelo%20WhatsApp%20com%20entrega%20em%20Camaçari."
+                    target="_blank">
+                    Como posso comprar pelo WhatsApp com entrega em Camaçari?
+                </a>
+            </li>
+        </ul>
+    </section>
+
+
+    <!-- Seção de clientes -->
+    <section class="clientes">
+        <h2>Nossos Clientes</h2>
+        <p>Nosso compromisso é entregar qualidade e satisfação. Veja o que nossos clientes dizem sobre nós!</p>
+    </section>
+
+    <!-- Redes sociais -->
+
+    <h2 class="titulo">Conecte-se Conosco</h2>
+
+    <section class="redes-sociais">
+        <div class="quadro">
+            <a href="https://www.instagram.com/souzaiphonescamacari" target="_blank" class="rede"
+                aria-label="Acesse nosso Instagram">
+                <img src="~/img/icons8-instagram-100.png" alt="Ícone do Instagram">
+                <p>Instagram</p>
+            </a>
+        </div>
+        <div class="quadro">
+            <a href="https://wa.me/123456789" target="_blank" class="rede" aria-label="Envie uma mensagem no WhatsApp">
+                <img src="~/img/icons8-whatsapp-100.png" alt="Ícone do WhatsApp">
+                <p>WhatsApp</p>
+            </a>
+        </div>
+    </section>
+
+
+    <footer class="site-footer">
+        <div class="footer-bottom-wrapper">
+            <p>&copy; 2024 Souza Iphones. Todos os direitos reservados.</p>
+        </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-links">
+                <a asp-controller="Home" asp-action="Sobre">Sobre nós</a> |
+                <a asp-controller="Home" asp-action="Ajuda">Contato/Ajuda</a> |
+                <a asp-controller="Home" asp-action="Privacy">Política de Privacidade</a> |
+                <a asp-controller="Home" asp-action="TermosDeUso">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        const slides = document.querySelector('.carousel-slide');
+        const images = document.querySelectorAll('.carousel-slide img');
+        const prevButton = document.querySelector('.prev-btn');
+        const nextButton = document.querySelector('.next-btn');
+
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.style.transform = `translateX(${-index * 100}%)`;
+        }
+
+        prevButton.addEventListener('click', () => {
+            currentIndex = (currentIndex <= 0) ? images.length - 1 : currentIndex - 1;
+            showSlide(currentIndex);
+        });
+
+        nextButton.addEventListener('click', () => {
+            currentIndex = (currentIndex >= images.length - 1) ? 0 : currentIndex + 1;
+            showSlide(currentIndex);
+        });
+
+        setInterval(() => {
+            currentIndex = (currentIndex >= images.length - 1) ? 0 : currentIndex + 1;
+            showSlide(currentIndex);
+        }, 5000);
+    </script>
+
+    <script>
+        document.getElementById("hamburguer").addEventListener("click", function () {
+            const menu = document.querySelector(".informação");
+            menu.classList.toggle("active");
+        });
+
+    </script>
+
+</body>
+
+</html>

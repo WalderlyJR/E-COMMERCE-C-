@@ -1,0 +1,24 @@
+@model IphoneModel
+
+@{
+    ViewData["Title"] = "Excluir Produto";
+}
+
+<link rel="stylesheet" href="~/css/confirmadeletar.css">
+
+<div class="delete-container">
+    <div class="delete-form-container">
+        <h2 class="delete-title">Tem certeza que deseja excluir?</h2>
+        <p class="delete-product-name">Você está prestes a excluir o iPhone <strong>@Model.Nome</strong>.</p>
+        <p class="delete-confirmation-text">Essa ação não pode ser desfeita. Você tem certeza de que deseja continuar?</p>
+        
+        <form asp-action="Deletar" method="post">
+            <input type="hidden" asp-for="Id" />
+
+            <div class="delete-buttons-container">
+                <button type="submit" class="delete-btn">Deletar</button>
+                <a href="@Url.Action("Iphones", "Iphone")" class="btn-voltar">Voltar</a>
+            </div>
+        </form>
+    </div>
+</div>

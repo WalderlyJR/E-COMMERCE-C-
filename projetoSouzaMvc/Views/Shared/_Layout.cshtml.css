@@ -1,0 +1,144 @@
+﻿header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  /* Centraliza os itens no header */
+  align-items: center;
+  padding: 0 20px;
+}
+
+.carrinho1 {
+  display: flex;
+  left : 130%;
+  justify-content: center;
+  top: 0px;
+}
+
+.informacao {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+  /* Centraliza os itens dentro da lista */
+}
+
+.informacao li {
+  position: relative;
+  margin: 0 15px;
+}
+
+.informacao li a,
+.informacao li span {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.informacao li a:hover {
+  color: #ffcc00;
+}
+
+.categoria,
+.cadastro {
+  position: relative;
+}
+
+.subcategorias,
+.subcadastros {
+  display: flex;
+  align-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 8px;
+
+}
+
+.subcategorias li,
+.subcadastros li {
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.subcategorias li a,
+.subcadastros li a {
+  font-size: 0.8rem;
+  color: white;
+  text-decoration: none;
+}
+
+.subcategorias li:hover,
+.subcadastros li:hover {
+  background-color: #555;
+}
+
+.categoria:hover .subcategorias,
+.cadastro:hover .subcadastros {
+  display: block;
+}
+
+.categoria span i,
+.cadastro span i {
+  margin-left: 8px;
+  font-size: 10px;
+  color: white;
+}
+
+.categoria:hover span i,
+.cadastro:hover span i {
+  transform: rotate(180deg);
+  transition: transform 0.8s ease;
+}
+
+.menu-hamburguer {
+  display: none;
+  cursor: pointer;
+  font-size: 30px;
+  color: white;
+  z-index: 1001;
+}
+
+@media (max-width: 768px) {
+  .informacao {
+      display: none;
+      flex-direction: column;
+      background-color: #333;
+      width: 100%;
+      padding: 20px;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      z-index: 999;
+  }
+
+  .informacao.active {
+      display: flex;
+  }
+
+  .menu-hamburguer {
+      display: block;
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+  }
+}
+

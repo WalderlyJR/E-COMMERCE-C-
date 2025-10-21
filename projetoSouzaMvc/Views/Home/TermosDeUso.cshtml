@@ -1,0 +1,92 @@
+@{
+    ViewData["Title"] = "Termos de Uso - Souza Iphones";
+}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+
+    <!-- Link para o seu CSS -->
+    <link rel="stylesheet" href="~/css/header.css">
+    <link rel="stylesheet" href="~/css/termosdeuso.css">
+    <link rel="stylesheet" href="~/css/footer.css">
+</head>
+
+<body>
+    <div class="termos-uso">
+        <div class="container">
+            <h1>Termos de Uso</h1>
+            <div class="box">
+                <p>Na Souza Iphones, oferecemos nossos produtos e serviços com a máxima transparência e qualidade. Estes
+                    Termos de Uso descrevem as condições sob as quais você pode acessar e utilizar nossos serviços.</p>
+            </div>
+
+            <div class="box">
+                <h2>1. Aceitação dos Termos</h2>
+                <p>Ao acessar e utilizar nossos serviços, você concorda com os Termos de Uso aqui descritos. Caso não
+                    concorde com algum dos termos, pedimos que não utilize os serviços.</p>
+            </div>
+
+            <div class="box">
+                <h2>2. Alterações nos Termos</h2>
+                <p>Podemos modificar estes Termos de Uso a qualquer momento, sem aviso prévio. Recomendamos que você
+                    revise esta página periodicamente.</p>
+            </div>
+
+            <div class="box">
+                <h2>3. Direitos Autorais</h2>
+                <p>Todo o conteúdo disponível em nosso site é protegido por direitos autorais. Não é permitido
+                    reproduzir, modificar ou distribuir qualquer material sem autorização prévia.</p>
+            </div>
+
+            <div class="box">
+                <h2>4. Uso Indevido</h2>
+                <p>Você concorda em não utilizar nossos serviços para fins ilegais ou para infringir os direitos de
+                    outras pessoas.</p>
+            </div>
+
+            <div class="box">
+                <h2>5. Limitação de Responsabilidade</h2>
+                <p>Não nos responsabilizamos por danos diretos ou indiretos decorrentes do uso dos nossos produtos ou
+                    serviços.</p>
+            </div>
+
+            <div class="box">
+                <h2>6. Política de Privacidade</h2>
+                <p>Seus dados são tratados conforme a nossa Política de Privacidade. Para mais informações, consulte a
+                    nossa Política de Privacidade.</p>
+            </div>
+
+            <div class="box">
+                <h2>7. Contato</h2>
+                <p>Se você tiver dúvidas sobre estes Termos de Uso, entre em contato conosco através do e-mail: <a
+                        href="mailto:contato@souzaiphones.com.br">contato@souzaiphones.com.br</a>.</p>
+            </div>
+
+            <p><strong>Última atualização: 01/12/2024</strong></p>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-bottom-wrapper">
+            <p style="color: #fff;">&copy; 2024 Souza Iphones. Todos os direitos reservados.</p>
+        </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-links">
+                <a asp-controller="Home" asp-action="Sobre">Sobre nós</a> |
+                <a asp-controller="Home" asp-action="Ajuda">Contato/Ajuda</a> |
+                <a asp-controller="Home" asp-action="Privacy">Política de Privacidade</a> |
+                <a asp-controller="Home" asp-action="TermosDeUso">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

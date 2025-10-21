@@ -1,0 +1,91 @@
+:root {
+    --primary-color: #ffffff; 
+    --secundary-color: #ffcc00; 
+    --button-bg: #ffcc00; 
+    --button-hover-bg: #e6b800;
+}
+
+.form-container {
+    margin-top: 2%;
+    display: flex;
+    height: 100vh;
+    justify-content: center; 
+    align-items: center;
+}
+
+.logo-container {
+    width: 25%; 
+    background-color: var(--secundary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 500px; 
+}
+
+.logo {
+    max-width: 80%; /* Ajustando a logo para não exagerar no tamanho */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Estilo do formulário */
+.form-content {
+    width: 35%; /* A largura do formulário, também ajustada */
+    background-color: var(--primary-color);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    height: auto; /* Ajustando a altura para se ajustar ao conteúdo */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centralizando o conteúdo do formulário */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px; /* Diminui a distância entre o título e os campos */
+}
+
+/* Estilo dos campos do formulário */
+div {
+    margin-bottom: 15px; /* Diminuindo a margem entre os campos */
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px; /* Menor espaçamento dentro dos campos */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem; /* Ajustando o tamanho da fonte para ficar mais compacto */
+}
+
+span.text-danger {
+    color: red;
+    font-size: 0.9rem;
+}
+
+/* Estilo do botão de envio */
+button {
+    width: 100%;
+    padding: 10px; /* Menor altura para o botão */
+    font-size: 1rem; /* Ajustando o tamanho da fonte */
+    background-color: var(--button-bg);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: var(--button-hover-bg);
+}

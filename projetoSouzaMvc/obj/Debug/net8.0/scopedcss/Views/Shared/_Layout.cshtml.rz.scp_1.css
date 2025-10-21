@@ -1,0 +1,137 @@
+header[b-amrbwrlghf] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  /* Centraliza os itens no header */
+  align-items: center;
+  padding: 0 20px;
+}
+
+.informacao[b-amrbwrlghf] {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+  /* Centraliza os itens dentro da lista */
+}
+
+.informacao li[b-amrbwrlghf] {
+  position: relative;
+  margin: 0 15px;
+}
+
+.informacao li a[b-amrbwrlghf],
+.informacao li span[b-amrbwrlghf] {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.informacao li a:hover[b-amrbwrlghf] {
+  color: #ffcc00;
+}
+
+.categoria[b-amrbwrlghf],
+.cadastro[b-amrbwrlghf] {
+  position: relative;
+}
+
+.subcategorias[b-amrbwrlghf],
+.subcadastros[b-amrbwrlghf] {
+  display: flex;
+  align-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 8px;
+
+}
+
+.subcategorias li[b-amrbwrlghf],
+.subcadastros li[b-amrbwrlghf] {
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.subcategorias li a[b-amrbwrlghf],
+.subcadastros li a[b-amrbwrlghf] {
+  font-size: 0.8rem;
+  color: white;
+  text-decoration: none;
+}
+
+.subcategorias li:hover[b-amrbwrlghf],
+.subcadastros li:hover[b-amrbwrlghf] {
+  background-color: #555;
+}
+
+.categoria:hover .subcategorias[b-amrbwrlghf],
+.cadastro:hover .subcadastros[b-amrbwrlghf] {
+  display: block;
+}
+
+.categoria span i[b-amrbwrlghf],
+.cadastro span i[b-amrbwrlghf] {
+  margin-left: 8px;
+  font-size: 10px;
+  color: white;
+}
+
+.categoria:hover span i[b-amrbwrlghf],
+.cadastro:hover span i[b-amrbwrlghf] {
+  transform: rotate(180deg);
+  transition: transform 0.8s ease;
+}
+
+.menu-hamburguer[b-amrbwrlghf] {
+  display: none;
+  cursor: pointer;
+  font-size: 30px;
+  color: white;
+  z-index: 1001;
+}
+
+@media (max-width: 768px) {
+  .informacao[b-amrbwrlghf] {
+      display: none;
+      flex-direction: column;
+      background-color: #333;
+      width: 100%;
+      padding: 20px;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      z-index: 999;
+  }
+
+  .informacao.active[b-amrbwrlghf] {
+      display: flex;
+  }
+
+  .menu-hamburguer[b-amrbwrlghf] {
+      display: block;
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+  }
+}
+

@@ -1,0 +1,28 @@
+/* Estilos para o footer */
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: #FFD700;  /* Cor amarela */
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 16px;  /* Aumentando o tamanho da fonte */
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,71 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: #f4f4f4; 
+}
+
+.delete-container {
+    width: 60%;
+    max-width: 500px; 
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    margin: auto; 
+    margin-top: 10%;
+}
+
+.delete-title {
+    font-size: 28px;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+.delete-product-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.delete-confirmation-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.delete-buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.delete-btn, .btn-voltar {
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    width: 150px;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+/* Botão Voltar */
+.btn-voltar {
+    background-color: #95a5a6;
+    color: #fff;
+    border: none;
+}
+
+.btn-voltar:hover {
+    background-color: #7f8c8d;
+}

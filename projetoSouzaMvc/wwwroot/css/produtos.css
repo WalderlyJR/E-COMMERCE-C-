@@ -1,0 +1,352 @@
+.carousel-inner {
+  width: 100%;
+  height: 80vh;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;
+  object-position: top;
+} 
+
+@media (max-width: 768px) {
+  .carousel-inner {
+    height: 40vh;
+  }
+}
+
+.container-button {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.btn-adicionar {
+  font-weight: bold;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #ff9900;
+  margin: 2%;
+  height: 8%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 380px; /* Garante altura mínima do card */
+  padding: 15px; /* Maior espaçamento para não ficar apertado */
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+  max-height: 30vh;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.card-body {
+  flex-grow: 1; /* Faz o conteúdo ocupar o restante da altura */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.card-body h5 {
+  font-weight: bold;
+  font-size: 1.2rem; 
+  color: #000000; 
+  margin-top: 15px;
+  line-height: 1.4;
+}
+
+/* Preço */
+.card-body .price {
+  font-size: 2.0rem; 
+  color: #000000; 
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+
+.especificacoes {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.especificacoes li {
+  margin-bottom: 5px;
+}
+
+.btn-warning {
+  background-color: #ff9900;
+  color: white;
+  height: 40px; /* Altura fixa para os botões */
+  border-radius: 25px; /* Borda arredondada */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.btn-warning:hover {
+  background-color: #e68900;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  height: 40px; /* Altura fixa para os botões */
+  border-radius: 25px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6368;
+}
+
+.d-flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.mt-auto {
+  margin-top: auto;
+}
+
+#cores {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cores-circulo {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+.cores-circulo::after {
+  content: attr(data-color);
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.cores-circulo:hover::after {
+  opacity: 1;
+}
+
+.titulo-celulares {
+  color: #ffffff;
+}
+
+label.textcapacidade {
+  font-weight: bold;
+  margin-right: 15px;
+  margin-bottom: 0;
+  display: inline-flex;
+  align-items: center;
+  color: #333;
+}
+
+#capacidades {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 5px;
+}
+
+#selecionar-capacidade-1 {
+  margin-left: 5%;
+  font-size: medium;
+  font-weight: normal;
+}
+
+.capacidade-botao {
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid #FF9800;
+  background-color: white;
+  transition: all 0.3s ease;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.capacidade-botao:hover {
+  background-color: #FFF3E0;
+  color: #FF5722;
+  border-color: #FF5722;
+}
+
+.capacidade-botao.selecionada {
+  font-weight: bold;
+  border-color: #FF5722;
+  color: #FF5722;
+  background-color: #FFEBEE;
+  box-shadow: 0 4px 8px rgba(255, 87, 34, 0.2);
+}
+
+label.textconectividade {
+  font-weight: bold;
+  margin-right: 15px;
+  margin-bottom: 0;
+  display: inline-flex;
+  align-items: center;
+  color: #333;
+}
+
+#conectividade {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 5px;
+}
+
+#selecionar-conectividade{
+  margin-left: 5%;
+  font-size: medium;
+  font-weight: normal;
+}
+
+.conectividade-botao {
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid #FF9800;
+  background-color: white;
+  transition: all 0.3s ease;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.conectividade-botao:hover {
+  background-color: #FFF3E0;
+  color: #FF5722;
+  border-color: #FF5722;
+}
+
+.conectividade-botao.selecionada {
+  font-weight: bold;
+  border-color: #FF5722;
+  color: #FF5722;
+  background-color: #FFEBEE;
+  box-shadow: 0 4px 8px rgba(255, 87, 34, 0.2);
+}
+
+
+.container-botoes-card {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.container-botoes-card {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 1%;
+  margin-top: 1%;
+}
+
+.button-editar-deletar {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.botao-editar-card, .botao-excluir-card {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Botão de edição */
+.botao-editar-card {
+  background-color: #007bff;
+}
+
+.botao-editar-card:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.botao-excluir-card {
+  background-color: #dc3545;
+}
+
+.botao-excluir-card:hover {
+  background-color: #a71d2a;
+  transform: scale(1.05);
+}
+
+.botao-editar-card:focus, .botao-excluir-card:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Adaptação responsiva */
+@media (max-width: 576px) {
+  .botao-editar-card, .botao-excluir-card {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}
+
+
+/* Estilos para a mensagem */
+.message-container {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: #f8d7da; 
+  color: #721c24; 
+  padding: 10px;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 20px; 
+  border-radius: 4px;
+  font-weight: bold;
+  height: 40vh;
+}

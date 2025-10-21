@@ -1,0 +1,98 @@
+@{
+    ViewData["Title"] = "Ajuda";
+}
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/css/ajuda.css">
+    <link rel="icon" href="img/WhatsApp Image 2024-11-25 at 14.11.44(1).jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="~/css/header.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/footer.css">
+
+    <title>Ajuda </title>
+</head>
+
+<body>
+
+    <!-- Seção principal de ajuda -->
+    <div class="ajuda-container">
+        <h1>Ajuda</h1>
+        <p>Encontre aqui as respostas para suas perguntas sobre nossos produtos e serviços!</p>
+
+        <!-- Perguntas frequentes -->
+        <div class="faq">
+            <h2>Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <h3>1. Como faço para comprar um celular?</h3>
+                <p>Para comprar um celular, basta acessar a seção "Compra" no menu, escolher o modelo desejado e seguir
+                    as instruções para finalizar a compra.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>2. Quais formas de pagamento vocês aceitam?</h3>
+                <p>Aceitamos pagamento via cartão de crédito, boleto bancário e transferência bancária.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>3. Os Produtos tem garantia?</h3>
+                <p>Sim, todos os produtos tem garantia, uns 6 meses outros 3meses e outros 12 meses garantia de fabrica
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>4. Como posso acompanhar o meu pedido?</h3>
+                <p>Você pode acompanhar o status do seu pedido através da área "Meus Pedidos", disponível no seu perfil,
+                    ou consultando o código de rastreio enviado por e-mail.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>5. Como faço para devolver um produto?</h3>
+                <p>Em caso de devolução, por favor, entre em contato conosco através da página de "Contato" ou envie um
+                    e-mail para nosso suporte.</p>
+            </div>
+        </div>
+
+        <!-- Contato -->
+        <div class="contato">
+            <h2>Precisa de mais ajuda?</h2>
+            <p>Se você não encontrou a resposta para sua dúvida, entre em contato conosco.</p>
+            <a href="https://www.whatsapp.com/?lang=pt_BR" class="btn">Entrar em Contato</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-bottom-wrapper">
+            <p>&copy; 2024 Souza Iphones. Todos os direitos reservados.</p>
+        </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-links">
+                <a asp-controller="Home" asp-action="Sobre">Sobre nós</a> |
+                <a asp-controller="Home" asp-action="Ajuda">Contato/Ajuda</a> |
+                <a asp-controller="Home" asp-action="Privacy">Política de Privacidade</a> |
+                <a asp-controller="Home" asp-action="TermosDeUso">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+
+        // Menu Hambúrguer
+        document.getElementById("hamburguer").addEventListener("click", function () {
+            const menu = document.querySelector(".informação");
+            menu.classList.toggle("active");
+        });
+
+    </script>
+
+</body>
+
+</html>

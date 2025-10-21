@@ -1,0 +1,43 @@
+﻿@{
+  ViewData["Title"] = "Souza Iphones";
+}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@ViewData["Title"] - Souza Iphones</title>
+
+  <!-- Links para os arquivos de CSS -->
+  <link rel="stylesheet" href="~/css/index.css" asp-append-version="true" />
+  <link rel="stylesheet" href="~/css/header.css" asp-append-version="true" />
+  <link rel="stylesheet" href="~/css/footer.css" />
+</head>
+
+<body>
+
+  <!-- Vídeo com autoplay e mudo -->
+  <div class="video-container">
+    <video autoplay muted loop playsinline>
+      <source src="~/video/videoplayback.mp4" type="video/mp4">
+      Seu navegador não suporta a reprodução de vídeos.
+    </video>
+
+    <!-- Logo sobre o vídeo -->
+    <div class="logo">
+      <img src="~/img/imagemSEMFUNDO.png" alt="Logo">
+    </div>
+  </div>
+
+  <!-- Título e subtítulo -->
+  <div class="titulo">
+    <h1>SouzaIphone</h1>
+    <p>A loja perfeita pra você</p>
+  </div>
+
+  
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+﻿@{
+    ViewData["Title"] = "Política de Privacidade - Souza Iphones";
+}
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+
+    <!-- Link para o seu CSS -->
+    <link rel="stylesheet" href="~/css/header.css">
+    <link rel="stylesheet" href="~/css/privacy.css">
+</head>
+
+<body>
+    <div class="privacy-policy">
+        <div class="container">
+            <h1>Política de Privacidade</h1>
+            <div class="box">
+                <p>Na Souza Iphones, respeitamos a sua privacidade e estamos comprometidos em proteger seus dados
+                    pessoais. Esta Política de Privacidade descreve como coletamos, usamos, compartilhamos e protegemos
+                    suas informações ao utilizar nossos serviços.</p>
+            </div>
+
+            <div class="box">
+                <h2>1. Quais informações coletamos?</h2>
+                <p>Coletamos informações como seu nome, endereço de e-mail, número de telefone e endereço IP quando você
+                    se registra em nosso site ou realiza uma compra.</p>
+            </div>
+
+            <div class="box">
+                <h2>2. Como usamos suas informações?</h2>
+                <p>Utilizamos seus dados para processar pedidos, fornecer suporte ao cliente, enviar promoções e
+                    melhorar a experiência no nosso site.</p>
+            </div>
+
+            <div class="box">
+                <h2>3. Compartilhamento de Dados</h2>
+                <p>Não compartilhamos suas informações pessoais com terceiros, exceto para parceiros que ajudam no
+                    processo de pagamento e entrega.</p>
+            </div>
+
+            <div class="box">
+                <h2>4. Segurança dos Dados</h2>
+                <p>Adotamos medidas de segurança para proteger seus dados, como criptografia de informações sensíveis.
+                </p>
+            </div>
+
+            <div class="box">
+                <h2>5. Seus direitos</h2>
+                <p>Você tem o direito de acessar, corrigir ou excluir seus dados pessoais. Para isso, entre em contato
+                    conosco pelo e-mail: <a href="mailto:contato@souzaiphones.com.br">contato@souzaiphones.com.br</a>.
+                </p>
+            </div>
+
+            <div class="box">
+                <h2>6. Cookies</h2>
+                <p>Usamos cookies para melhorar sua experiência em nosso site. Você pode desativar os cookies nas
+                    configurações do seu navegador.</p>
+            </div>
+
+            <div class="box">
+                <h2>7. Alterações nesta Política</h2>
+                <p>Podemos atualizar esta Política de Privacidade. Notificaremos você sobre qualquer alteração
+                    importante em nosso site.</p>
+            </div>
+
+            <div class="box">
+                <h2>8. Contato</h2>
+                <p>Se tiver dúvidas sobre esta Política de Privacidade, entre em contato conosco através de nosso
+                    e-mail: <a href="mailto:contato@souzaiphones.com.br">contato@souzaiphones.com.br</a>.</p>
+            </div>
+
+            <p><strong>Última atualização: 01/12/2024</strong></p>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-bottom-wrapper">
+            <p style="color: #fff;">&copy; 2024 Souza Iphones. Todos os direitos reservados.</p>
+        </div>
+
+        <div class="footer-links-wrapper">
+            <div class="footer-links">
+                <a asp-controller="Home" asp-action="Sobre">Sobre nós</a> |
+                <a asp-controller="Home" asp-action="Ajuda">Contato/Ajuda</a> |
+                <a asp-controller="Home" asp-action="Privacy">Política de Privacidade</a> |
+                <a asp-controller="Home" asp-action="TermosDeUso">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+/* ======== Geral (Estilização base do body) ======== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: black;
+}
+
+/* ======== Container de Vídeo ======== */
+.video-container {
+    position: relative;
+    width: 100vw;
+    height: 70vh; 
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* ======== Logo Centralizado ======== */
+.logo {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.logo img {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ======== Título e Texto Sobreposto ======== */
+.titulo {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.titulo h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #fff;
+}
+
+.titulo p {
+    margin: 5px 0 0;
+    font-size: 1.2em;
+    color: #fff;
+}
